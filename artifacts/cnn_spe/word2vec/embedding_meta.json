@@ -1,0 +1,17 @@
+{
+  "source": "/home/huyen_202414629/Vietnamese-News-Classification/data/train.csv",
+  "train_only": true,
+  "text_col": "title",
+  "body_col": null,
+  "tokenizer": "underthesea",
+  "lowercase": true,
+  "embedding_dim": 100,
+  "window": 5,
+  "sg": 1,
+  "epochs": 20,
+  "min_count": 2,
+  "num_sequences": 1732,
+  "num_tokens": 19883,
+  "vocab_size": 1995,
+  "seed": 42
+}

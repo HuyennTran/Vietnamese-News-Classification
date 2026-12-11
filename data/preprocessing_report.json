@@ -1,15 +1,15 @@
 {
-    "total_raw_records": 1243,
-    "total_after_preprocessing": 1242,
+    "total_raw_records": 2477,
+    "total_after_preprocessing": 2475,
     "duplicate_method": "url_or_title",
-    "duplicates_removed": 1,
-    "train_size": 869,
-    "validation_size": 186,
-    "test_size": 187,
+    "duplicates_removed": 2,
+    "train_size": 1732,
+    "validation_size": 371,
+    "test_size": 372,
     "label_distribution": {
-        "0": 309,
-        "1": 313,
-        "2": 310,
-        "3": 310
+        "0": 590,
+        "1": 626,
+        "2": 625,
+        "3": 634
     }
 }

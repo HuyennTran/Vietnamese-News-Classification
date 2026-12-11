@@ -1,0 +1,11 @@
+method: method_1
+data:
+  train_csv: data/train.csv
+  validation_csv: data/validation.csv
+  test_csv: data/test.csv
+  text_column: title
+  label_column: label
+  labels_file: labels.json
+output:
+  checkpoint_dir: artifacts/method_1
+  results_dir: results/method_1
