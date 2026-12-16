@@ -10,6 +10,7 @@ METHODS = {
     "method_1": "src.models.method_1.pipeline",  
     "method_2": "src.models.method_2.pipeline",  
     "cnn_spe": "src.models.cnn_spe.pipeline",    
+    "textcnn": "src.models.textcnn.pipeline",
 }
 
 

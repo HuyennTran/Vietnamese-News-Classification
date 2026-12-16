@@ -1,0 +1,81 @@
+{
+  "samples": 387,
+  "accuracy": 0.8656330749354005,
+  "macro_precision": 0.8661825183006795,
+  "macro_recall": 0.8653527287067659,
+  "macro_f1": 0.8655730324850766,
+  "weighted_f1": 0.8661358971539576,
+  "classification_report": {
+    "giáo dục": {
+      "precision": 0.8125,
+      "recall": 0.8478260869565217,
+      "f1-score": 0.8297872340425532,
+      "support": 92.0
+    },
+    "kinh doanh": {
+      "precision": 0.8367346938775511,
+      "recall": 0.8367346938775511,
+      "f1-score": 0.8367346938775511,
+      "support": 98.0
+    },
+    "thể thao": {
+      "precision": 0.9468085106382979,
+      "recall": 0.9081632653061225,
+      "f1-score": 0.9270833333333334,
+      "support": 98.0
+    },
+    "sức khỏe": {
+      "precision": 0.8686868686868687,
+      "recall": 0.8686868686868687,
+      "f1-score": 0.8686868686868687,
+      "support": 99.0
+    },
+    "accuracy": 0.8656330749354005,
+    "macro avg": {
+      "precision": 0.8661825183006795,
+      "recall": 0.8653527287067659,
+      "f1-score": 0.8655730324850766,
+      "support": 387.0
+    },
+    "weighted avg": {
+      "precision": 0.8670212765957448,
+      "recall": 0.8656330749354005,
+      "f1-score": 0.8661358971539576,
+      "support": 387.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      78,
+      6,
+      2,
+      6
+    ],
+    [
+      8,
+      82,
+      3,
+      5
+    ],
+    [
+      4,
+      3,
+      89,
+      2
+    ],
+    [
+      6,
+      7,
+      0,
+      86
+    ]
+  ],
+  "label_names": [
+    "giáo dục",
+    "kinh doanh",
+    "thể thao",
+    "sức khỏe"
+  ],
+  "evaluated_file": "/home/huyen_202414629/Vietnamese-News-Classification/data/test.csv",
+  "variant": "non_static"
+}

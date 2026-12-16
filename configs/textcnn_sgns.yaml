@@ -1,0 +1,48 @@
+method: textcnn
+
+data:
+  train_csv: data/train.csv
+  validation_csv: data/validation.csv
+  test_csv: data/test.csv
+  text_column: title
+  label_column: label
+  labels_file: data/labels.json
+
+embedding:
+  output_dir: artifacts/textcnn/sgns
+  tokenizer: underthesea
+  lowercase: true
+  vector_size: 100
+  window: 5
+  min_count: 2
+  negative: 5
+  negative_power: 0.75
+  epochs: 20
+  batch_size: 1024
+  learning_rate: 0.01
+
+model:
+  max_length: 64
+  kernel_sizes: [3, 4, 5]
+  num_filters: 100
+  dropout: 0.5
+  freeze_embeddings: false        # Fine-tune SGNS vectors with the classification loss
+
+training:
+  seed: 42
+  batch_size: 40
+  epochs: 30
+  learning_rate: 0.0001
+  weight_decay: 0.0
+  patience: 5
+  device: auto
+  cpu_threads: 4
+
+output:
+  checkpoint_dir: artifacts/textcnn  # static/ or non_static/ is appended
+  results_dir: results/textcnn
+
+predict:
+  input_text: null                  # null prompts for a headline
+  input_csv: null                   # optional CSV with the text column
+  top_k: 3
