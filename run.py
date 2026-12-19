@@ -11,6 +11,7 @@ METHODS = {
     "method_2": "src.models.method_2.pipeline",  
     "cnn_spe": "src.models.cnn_spe.pipeline",    
     "textcnn": "src.models.textcnn.pipeline",
+    "phobert": "src.models.phobert.pipeline",
 }
 
 

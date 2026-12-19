@@ -1,0 +1,38 @@
+# PhoBERT(Nguyen & Tuan Nguyen, EMNLP 2020), adapted for Vietnamese news.
+method: phobert
+
+data:
+  train_csv: data/train.csv
+  validation_csv: data/validation.csv
+  test_csv: data/test.csv
+  text_column: title
+  label_column: label
+  labels_file: data/labels.json
+
+model:
+  pretrained_name: vinai/phobert-base
+  tokenizer: vncorenlp  
+  vncorenlp_dir: tools/vncorenlp      
+  max_length: 64
+  dropout: 0.1
+  freeze_encoder: false          # false = fine-tune toàn bộ mạng; true = chỉ train lớp phân loại cuối
+
+training:
+  seed: 42
+  batch_size: 32
+  epochs: 30
+  learning_rate: 0.00001         # 1e-5 
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  patience: 3
+  device: auto                   # auto / cpu / cuda
+
+output:
+  checkpoint_dir: artifacts/phobert/main
+  results_dir: results/phobert
+
+predict:
+  input_text: null               # null -> ask interactively
+  input_csv: null                # optional teacher-provided CSV (unlabeled)
+  output_csv: results/phobert/predictions.csv
+  top_k: 3
